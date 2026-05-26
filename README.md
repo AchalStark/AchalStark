@@ -1,4 +1,4 @@
-# 💫 About Me:
+# About Me:
 Hi, I'm Achal <br><br>🎓 Pursuing a **B.S. in Data Science and Applications** from **IIT Madras**  <br>⚡ Pursuing a **B.Tech in Electrical Engineering** from **Gati Shakti Vishwavidyalaya**  <br><br>💡 Passionate about **Machine Learning**, **Data Science**, and solving real-world problems using technology.  <br>🔐 I also have a strong interest in **Cyber Security** and enjoy exploring security concepts and tools in my free time.  <br><br>🚀 Always curious to learn, build, and collaborate on innovative projects.  
 
 
